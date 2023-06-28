@@ -5,7 +5,7 @@
  
 ## Design
 + [Figma](https://github.com/mtvs-server-second-study/developer-agency/wiki/Figma)
-+ [Architecture]https://github.com/mtvs-server-second-study/developer-agency/wiki/Architecture
++ [Architecture](https://github.com/mtvs-server-second-study/developer-agency/wiki/Architecture)
   
 ## DB
 + [DB Design](https://github.com/mtvs-server-second-study/developer-agency/wiki/DB-DESIGN)
