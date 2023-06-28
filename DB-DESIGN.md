@@ -1,8 +1,8 @@
-# 📦DB 데이터  
+# 📦DB BLUE PRINT
 <img width="542" alt="Untitled" src="https://github.com/mtvs-server-second-study/developer-agency/assets/125876896/e15e9ab4-98a7-4b0d-a728-0cc42ebf5166">      
   
   
-# SQL   
+# CREATE SQL QUERY
 
 ```
 create database developerdb;
