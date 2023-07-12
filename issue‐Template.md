@@ -1,3 +1,4 @@
+# Entity
 ##Description
 Entity 를 개발하였을 경우 사용하는 이슈 템플릿입니다.
 
@@ -35,6 +36,7 @@ Entity 를 개발하였을 경우 사용하는 이슈 템플릿입니다.
 * 기타사항을 작성한다.
 * 기타사항을 작성한다.
 
+# HTML
 ## Description
 HTML 을 개발하였을 경우 사용하는 이슈 템플릿입니다.
 
@@ -58,6 +60,7 @@ HTML 을 개발하였을 경우 사용하는 이슈 템플릿입니다.
 
 * 변경된 이미지를 넣어주세요.
 
+# Repository
 ## Description
 Repository 를 개발하였을 경우 사용하는 이슈 템플릿입니다.
 
@@ -85,6 +88,7 @@ Repository 를 개발하였을 경우 사용하는 이슈 템플릿입니다.
 * 기타사항을 작성한다.
 * 기타사항을 작성한다.
 
+# Service
 ## Description
 Service 를 개발하였을 경우 사용하는 이슈 템플릿입니다.   
 ### 아래 항목 중 해당하는 Service의 패키지를 선택해주세요.
@@ -134,6 +138,7 @@ return : upgradeLevel + 1 OR 0
 **Additional context**
 Add any other context or screenshots about the feature request here.
 
+# Test
 ## Description
 테스트에 관한 이슈 템플릿입니다.
 
@@ -170,6 +175,7 @@ assert : true / false
 * 기타사항을 작성한다.
 * 기타사항을 작성한다.
 
+# Update
 ## Description
 특정 클래스의 메서드를 수정할 경우 작성하는 이슈 템플릿입니다.
 
