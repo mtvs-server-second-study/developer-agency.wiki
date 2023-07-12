@@ -1,21 +1,3 @@
----
-name: 'Issue: entity-issue'
-about: Entity 개발 이슈 템플릿
-title: ''
-labels: ''
-assignees: ''
-
----
-
----
-name: 'Issue: entity-issue'
-about: Entity 개발 이슈 템플릿
-title: ''
-labels: ''
-assignees: ''
-
----
-
 ##Description
 Entity 를 개발하였을 경우 사용하는 이슈 템플릿입니다.
 
